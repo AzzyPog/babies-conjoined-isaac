@@ -1,0 +1,8 @@
+<items gfxroot="gfx/items/" version="1">
+    <passive 
+    id="1" name="conjoined counter" 
+    gfx="placeholder.png" description="it does nothing" 
+    quality="0" cache="familiars" 
+    tags="baby" hidden="true" 
+    />
+</items>
